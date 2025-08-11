@@ -73,11 +73,11 @@ async function listarClientes() {
 }
 // Função para atualizar as informações do cliente
 async function atualizarCliente() {
-    const nome = document.getElementById('nome').value;
-    const cpf = document.getElementById('cpf').value;
-    const email = document.getElementById('email').value;
-    const telefone = document.getElementById('telefone').value;
-    const endereco = document.getElementById('endereco').value;
+    const nome = document.getElementById('cliente-nome').value;
+    const cpf = document.getElementById('cliente-cpf').value;
+    const email = document.getElementById('cliente-email').value;
+    const telefone = document.getElementById('cliente-telefone').value;
+    const endereco = document.getElementById('cliente-endereco').value;
 
     const clienteAtualizado = {
         nome,
@@ -110,10 +110,10 @@ async function atualizarCliente() {
 
 
 async function limpaCliente() {
-    document.getElementById('nome').value = '';
-    document.getElementById('cpf').value = '';
-    document.getElementById('email').value = '';
-    document.getElementById('telefone').value = '';
-    document.getElementById('endereco').value = '';
+    document.getElementById('cliente-nome').value = '';
+    document.getElementById('cliente-cpf').value = '';
+    document.getElementById('cliente-email').value = '';
+    document.getElementById('cliente-telefone').value = '';
+    document.getElementById('cliente-endereco').value = '';
 
 }
